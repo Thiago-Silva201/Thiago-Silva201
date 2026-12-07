@@ -1,6 +1,6 @@
-<!-- TOPO: BANNER PROFISSIONAL ONE PIECE (Opção 1) -->
+<!-- TOPO: BANNER AUTOMÁTICO (NUNCA QUEBRA) -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/main/assets/header-onepiece-minimal.png" width="100%" alt="Banner Thiago Silva - Desenvolvedor Front-End" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=210&section=header&text=Thiago%20Silva&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20T.I.%20%7C%20Desenvolvedor%20Front-End%20em%20Formação&descAlignY=62&descSize=18&animation=fadeIn" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
@@ -12,14 +12,14 @@
 
 <!-- CONTADOR DE VISITAS -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=thiago-silva201&label=Visitas+no+Perfil&color=1e3a8a&style=for-the-badge" alt="Thiago-Silva201 GitHub Stats" />
+  <img src="https://komarev.com/ghpvc/?username=thiago-silva201&label=Visitas+no+Perfil&color=1e3a8a&style=for-the-badge" alt="Visitas no Perfil" />
 </div>
 
 <br/>
 
 ---
 
-<!-- SOBRE MIM: COM ZORO E PS5 (Opção 2) -->
+<!-- SOBRE MIM -->
 <div align="center">
   <table align="center" border="0" width="100%">
     <tr>
@@ -35,8 +35,8 @@
         </ul>
       </td>
       <td width="40%" align="center">
-        <!-- GIF do Zoro jogando PS5 -->
-        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW9xN3FpOGFkNXJzcHB4OXk5OXJxdDVyd3FlYnJ6cDVxeW5yZnYxOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZPJ3HRVTI738I/giphy.gif" width="280" alt="Zoro PS5 Gamer GIF" />
+        <!-- GIF HOSPEDADO NO PRÓPRIO GITHUB -->
+        <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="260" alt="Dev Codando" />
       </td>
     </tr>
   </table>
@@ -78,10 +78,8 @@
 
 Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botões para conferir!
 
-<!-- PROJETOS: ORGANIZADOS EM 4 COLUNAS -->
 <table align="center">
   <tr>
-    <!-- Projeto 1: Portfólio -->
     <td align="center" width="25%" valign="top">
       <h3>🌐<br/>Meu Portfólio</h3>
       <p>Site pessoal reunindo minha trajetória, habilidades e projetos.</p>
@@ -89,8 +87,6 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
         <img src="https://img.shields.io/badge/Acessar-1e3a8a?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Link Portfólio" />
       </a>
     </td>
-    
-    <!-- Projeto 2: GTA 6 -->
     <td align="center" width="25%" valign="top">
       <h3>🏎️<br/>GTA 6 Landing Page</h3>
       <p>Página temática inspirada no universo de GTA VI, foco em UI.</p>
@@ -98,8 +94,6 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
         <img src="https://img.shields.io/badge/Acessar-dc2626?style=for-the-badge&logo=playstation&logoColor=white" alt="Link GTA 6" />
       </a>
     </td>
-    
-    <!-- Projeto 3: Minecraft Fight -->
     <td align="center" width="25%" valign="top">
       <h3>⚔️<br/>Minecraft Fight</h3>
       <p>Projeto interativo aplicando lógica de programação com JavaScript.</p>
@@ -107,8 +101,6 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
         <img src="https://img.shields.io/badge/Acessar-16a34a?style=for-the-badge&logo=minecraft&logoColor=white" alt="Link Minecraft Fight" />
       </a>
     </td>
-
-    <!-- Projeto 4: MalCriadinhas.com -->
     <td align="center" width="25%" valign="top">
       <h3>✨<br/>MalCriadinhas.com</h3>
       <p>Desenvolvimento de página web para e-commerce/catálogo.</p>
@@ -126,19 +118,19 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
 <h2>📊 Estatísticas no GitHub</h2>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Thiago's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&card_width=320" alt="Thiago's Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&card_width=320" alt="Linguagens Mais Usadas" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Thiago's GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Sequência de Commits" />
 </div>
 
 <br/>
 
 ---
 
-<h2> 📫 Onde me encontrar</h2>
+<h2>📫 Onde me encontrar</h2>
 
 <div align="center">
   <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
