@@ -1,6 +1,6 @@
-<!-- TOPO: BANNER AUTOMÁTICO (NUNCA QUEBRA) -->
+<!-- TOPO: BANNER ONE PIECE -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=210&section=header&text=Thiago%20Silva&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20T.I.%20%7C%20Desenvolvedor%20Front-End%20em%20Formação&descAlignY=62&descSize=18&animation=fadeIn" alt="Banner Thiago Silva" />
+  <img width="100%" src="./banner.jpg" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
@@ -19,7 +19,7 @@
 
 ---
 
-<!-- SOBRE MIM -->
+<!-- SOBRE MIM + ZORO -->
 <div align="center">
   <table align="center" border="0" width="100%">
     <tr>
@@ -35,8 +35,7 @@
         </ul>
       </td>
       <td width="40%" align="center">
-        <!-- GIF HOSPEDADO NO PRÓPRIO GITHUB -->
-        <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="260" alt="Dev Codando" />
+        <img src="./zoro.gif" width="260" alt="Zoro One Piece" />
       </td>
     </tr>
   </table>
@@ -136,10 +135,10 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
   <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-1e3a8a?style=for-the-badge&logo=safari&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/SEU-USUARIO-AQUI" target="_blank">
+  <a href="https://www.instagram.com/thiagoanhaia_/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="mailto:seuemail@exemplo.com">
+  <a href="mailto:thiagoanhaia46@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
