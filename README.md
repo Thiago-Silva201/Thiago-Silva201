@@ -1,7 +1,6 @@
-[gemini-code-1796666235132 67.md](https://github.com/user-attachments/files/35995548/gemini-code-1796666235132.67.md)
-<!-- TOPO: BANNER ONE PIECE -->
+<!-- TOPO: BANNER DINÂMICO -->
 <div align="center">
-  <img width="100%" src="./banner.jpg" alt="Banner Thiago Silva" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=210&section=header&text=Thiago%20Silva&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20T.I.%20%7C%20Desenvolvedor%20Front-End%20em%20Formação&descAlignY=62&descSize=18&animation=fadeIn" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
@@ -20,7 +19,7 @@
 
 ---
 
-<!-- SOBRE MIM + ZORO -->
+<!-- SOBRE MIM + GIF DO ZORO -->
 <div align="center">
   <table align="center" border="0" width="100%">
     <tr>
@@ -36,7 +35,7 @@
         </ul>
       </td>
       <td width="40%" align="center">
-        <img src="./zoro.gif" width="260" alt="Zoro One Piece" />
+        <img src="https://media.tenor.com/Z9A_Z7q_W2AAAAAM/roronoa-zoro-one-piece.gif" width="260" alt="Zoro One Piece" />
       </td>
     </tr>
   </table>
