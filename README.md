@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35994628/readme_md.1.md)
+
 <div align="center">
   <!-- Banner no topo com efeito de ondas e título -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D32F2F,50:F57C00,100:FBC02D&height=210&section=header&text=Thiago%20Silva&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20T.I.%20|%20Desenvolvedor%20Web%20em%20Treinamento%20🏴‍☠️&descAlignY=62&descSize=18" width="100%"/>
