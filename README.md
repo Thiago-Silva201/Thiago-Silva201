@@ -1,6 +1,6 @@
-<!-- TOPO: BANNER ONE PIECE (banner master.jpg) -->
+<!-- TOPO: BANNER ONE PIECE -->
 <div align="center">
-  <img width="100%" src="./banner%20master.jpg" alt="Banner Thiago Silva" />
+  <img width="100%" src="https://github.com/user-attachments/assets/74f5efd1-3dea-4ea6-bff6-3c1b6736b1ef" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
@@ -149,4 +149,3 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=100&section=footer" alt="Rodapé GitHub" />
 </div>
-s
