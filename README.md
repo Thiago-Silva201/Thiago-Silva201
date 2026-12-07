@@ -1,6 +1,6 @@
-<!-- TOPO: BANNER ONE PIECE (LINK CORRIGIDO E CENTRALIZADO) -->
+<!-- TOPO: BANNER ONE PIECE SEM BORDAS -->
 <div align="center">
-  <img width="550" src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/main/Gemini_Generated_Image_yg5kxqyg5kxqyg5k.jpg" alt="Banner Thiago Silva" />
+  <img width="100%" src="./banner.jpg" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
@@ -129,7 +129,7 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
 
 ---
 
-<h2> 📫 Onde me encontrar</h2>
+<h2>📫 Onde me encontrar</h2>
 
 <div align="center">
   <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
