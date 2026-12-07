@@ -1,6 +1,6 @@
-<!-- TOPO: BANNER ONE PIECE PERSONALIZADO -->
+<!-- TOPO: BANNER ONE PIECE COMPACTO -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/refs/heads/main/Gemini_Generated_Image_yg5kxqyg5kxqyg5k.jpg" alt="Banner Thiago Silva" />
+  <img width="65%" src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/refs/heads/main/Gemini_Generated_Image_yg5kxqyg5kxqyg5k.jpg" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
