@@ -1,78 +1,143 @@
-[readme_md.md](https://github.com/user-attachments/files/35994382/readme_md.md)
+(https://github.com/user-attachments/files/35994628/readme_md.1.md)
 <div align="center">
-  
-  <!-- Banner / Título Animado -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F7B731&center=true&vCenter=true&width=700&lines=E+a%C3%AD%2C+tripula%C3%A7%C3%A3o!+Eu+sou+o+Thiago+Silva+%F0%9F%91%8B;Estudante+de+T.I.+em+busca+do+meu+One+Piece+%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F;Desenvolvedor+Web+em+evolu%C3%A7%C3%A3o+%F0%9F%9A%80" alt="Typing SVG" />
+  <!-- Banner no topo com efeito de ondas e título -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D32F2F,50:F57C00,100:FBC02D&height=210&section=header&text=Thiago%20Silva&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20T.I.%20|%20Desenvolvedor%20Web%20em%20Treinamento%20🏴‍☠️&descAlignY=62&descSize=18" width="100%"/>
+
+  <!-- Texto animado digitando sozinho -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FBC02D&center=true&vCenter=true&width=650&lines=Fala%2C+dev!+Bem-vindo+ao+meu+navio+do+c%C3%B3digo!;Explorando+os+mares+do+HTML%2C+CSS+e+JavaScript;Futuro+Rei+dos+Desenvolvedores+Web+%F0%9F%91%92;Apaixonado+por+c%C3%B3digo%2C+futebol%2C+PS5+e+One+Piece!" alt="Typing SVG" />
+  </a>
 
   <br/>
 
-  <!-- GIF Temático (One Piece) -->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW54Z3B5aG96Y3J4Z3B5aG96Y3J4Z3B5aG96Y3J4Z3B5aG96YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SJXzadwbexJEAZ9S1B/giphy.gif" width="400" alt="Luffy GIF" />
-
+  <!-- Contador de visitas e status -->
+  <img src="https://komarev.com/ghpvc/?username=thiago-silva201&label=TRIPULANTES+QUE+PASSARAM+AQUI&color=D32F2F&style=for-the-badge" alt="Visitas no Perfil" />
 </div>
 
-<br/>
+---
 
 ### 🏴‍☠️ Sobre mim
 
-Fala, dev! Tudo certo? Meu nome é **Thiago Silva** e atualmente estou navegando pelos mares da **Tecnologia da Informação**, estudando e me especializando para construir aplicações web incríveis. 
+<table>
+  <tr>
+    <td width="62%">
+      <p>
+        E aí, tudo certo? Eu sou o <b>Thiago Silva</b>! Atualmente estou navegando pelos mares da <b>Tecnologia da Informação</b>, estudando e me especializando para criar aplicações web cada vez mais incríveis e interativas.
+      </p>
+      <p>
+        Assim como o Luffy reúne sua tripulação rumo a <i>Laugh Tale</i>, eu estou dominando as principais ferramentas de desenvolvimento para conquistar meu espaço no mundo da programação!
+      </p>
+      <ul>
+        <li>🔭 <b>Foco atual:</b> Desenvolvimento Front-End e lógica de programação.</li>
+        <li>🌐 <b>Portfólio Oficial:</b> <a href="https://thiago-silva201.github.io/Portif-lio_/"><b>Clique aqui para acessar meu site</b></a></li>
+        <li>⚽ <b>Hobbies:</b> Jogar bola, zerar jogos no <b>PS5</b> 🎮 e maratonar <b>One Piece</b> 👒.</li>
+      </ul>
+    </td>
+    <td width="38%" align="center">
+      <img src="https://media.tenor.com/2roX3uxz_68AAAAC/luffy-one-piece.gif" width="260" style="border-radius: 12px;" alt="Luffy One Piece"/>
+    </td>
+  </tr>
+</table>
 
-Assim como o Luffy precisa de uma boa tripulação para chegar a Laugh Tale, eu estou reunindo as melhores ferramentas e conhecimentos de programação para conquistar meu espaço na área de tecnologia!
+---
 
-- 🔭 **Atualmente:** Focado em desenvolvimento Web e aprimorando minha lógica de programação.
-- 🌱 **Estudando:** JavaScript, HTML5, CSS3 e aprofundando meus conhecimentos na área de T.I.
-- 🌐 **Meu Portfólio:** Dá uma olhada nos meus projetos aqui 👉 **[Acessar Portfólio](https://thiago-silva201.github.io/Portif-lio_/)**
-- ⚡ **Fora do código:** Quando não estou no VS Code, você provavelmente vai me encontrar batendo uma bola ⚽, zerando algum jogo no **PS5** 🎮 ou acompanhando os episódios de **One Piece** 👒.
+### 🚀 Projetos em Destaque (Minha Vitrine)
 
-<br/>
+Dá uma olhada em alguns dos projetos que já tirei do papel e coloquei no ar:
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <h3>🌐 Meu Portfólio</h3>
+        <p>Minha página oficial reunindo meus trabalhos, habilidades e evolução na área de T.I.</p>
+        <a href="https://thiago-silva201.github.io/Portif-lio_/">
+          <img src="https://img.shields.io/badge/ACESSAR_PROJETO-FBC02D?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Acessar Portfólio"/>
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <h3>🌴 GTA 6 Landing Page</h3>
+        <p>Página temática inspirada no universo de GTA VI, focada em design visual e responsividade.</p>
+        <a href="https://thiago-silva201.github.io/GTA-6/">
+          <img src="https://img.shields.io/badge/JOGAR_/_VER_AO_VIVO-D32F2F?style=for-the-badge&logo=playstation&logoColor=white" alt="Ver GTA 6"/>
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <h3>⚔️ Minecraft Fight</h3>
+        <p>Projeto interativo inspirado em Minecraft com mecânicas de batalha direto no navegador.</p>
+        <a href="https://thiago-silva201.github.io/MINECRAFT-FIGHT/">
+          <img src="https://img.shields.io/badge/JOGAR_/_VER_AO_VIVO-388E3C?style=for-the-badge&logo=gamepad&logoColor=white" alt="Ver Minecraft Fight"/>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
 
 ### 🛠️ Meu Arsenal (Tecnologias & Ferramentas)
 
-Aqui estão as ferramentas que eu uso no meu dia a dia para tirar ideias do papel:
-
-**Linguagens & Marcação:**
-<div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Portugol-2B5B84?style=for-the-badge&logo=codeforces&logoColor=white" alt="Portugol" />
-</div>
-
-<br/>
-
-**Ferramentas & Design:**
-<div align="left">
-  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Portugol-00599C?style=for-the-badge&logo=codeblocks&logoColor=white" alt="Portugol" />
+  <br/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
-<br/>
+---
 
-### 📊 Minhas Estatísticas no GitHub
+### 🎯 Rota de Evolução (O que estou estudando agora)
+
+Acompanhe meu progresso na jornada para dominar o desenvolvimento web:
+
+- [x] **Lógica de Programação** (Portugol & Algoritmos) — `Concluído! ✅`
+- [x] **Estrutura e Estilização Web** (HTML5 & CSS3) — `Em prática constante 🚀`
+- [ ] **JavaScript Moderno (DOM, APIs e Interatividade)** — `Estudando agora... 🔥`
+- [ ] **Git & GitHub Avançado** — `Em andamento ⚙️`
+- [ ] **Próximo passo: React.js ou Node.js** — `No radar 🧭`
+
+---
+
+### 📊 Estatísticas da Minha Jornada no GitHub
 
 <div align="center">
-  <a href="https://github.com/thiago-silva201">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=7&theme=tokyonight&locale=pt-br"/>
-  </a>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&title_color=FBC02D&icon_color=D32F2F&border_color=F57C00&bg_color=0D1117&locale=pt-br" alt="Estatísticas do GitHub"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=6&theme=tokyonight&title_color=FBC02D&border_color=F57C00&bg_color=0D1117&locale=pt-br" alt="Linguagens mais usadas"/>
 </div>
 
 <br/>
+
+<div align="center">
+  <!-- Gráfico de contribuições / atividade -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=tokyonight&ring=D32F2F&fire=FBC02D&currStreakLabel=FBC02D&border=F57C00&background=0D1117&locale=pt_BR" alt="Sequência de Commits"/>
+</div>
+
+---
 
 ### 🤝 Vamos nos conectar?
 
-Curtiu o perfil ou quer trocar uma ideia sobre código, futebol, PS5 ou teorias de One Piece? Me chama por aqui:
-
-<div align="left">
-  <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
-    <img src="https://img.shields.io/badge/Meu_Portf%C3%B3lio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio" />
-  </a>
-  <!-- Dica: Quando tiver LinkedIn ou E-mail para adicionar, basta descomentar ou pedir que eu coloco aqui! -->
-</div>
-
-<br/>
+Quer trocar uma ideia sobre programação, bater um papo sobre futebol, jogos de PS5 ou teorias de One Piece? Me chama nas redes:
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+  <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
+    <img src="https://img.shields.io/badge/Meu_Portfólio-FBC02D?style=for-the-badge&logo=safari&logoColor=black" alt="Portfólio"/>
+  </a>
+  <!-- Substitua os links (#) abaixo pelos seus links reais quando quiser! -->
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+  </a>
 </div>
+
+<!-- Rodapé decorativo -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC02D,50:F57C00,100:D32F2F&height=100&section=footer" width="100%"/>
