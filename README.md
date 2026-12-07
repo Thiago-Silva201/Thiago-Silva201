@@ -1,143 +1,157 @@
 
+<!-- BANNER TOPO ONE PIECE -->
 <div align="center">
-  <!-- Banner no topo com efeito de ondas e título -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D32F2F,50:F57C00,100:FBC02D&height=210&section=header&text=Thiago%20Silva&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20T.I.%20|%20Desenvolvedor%20Web%20em%20Treinamento%20🏴‍☠️&descAlignY=62&descSize=18" width="100%"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,50:8B0000,100:D4AF37&height=210&section=header&text=THIAGO%20SILVA&fontSize=55&fontColor=FFD700&fontAlignY=38&desc=🏴‍☠️%20Rumo%20ao%20One%20Piece%20da%20Programação%20|%20Dev%20em%20Formação%20🏴‍☠️&descAlignY=62&descSize=18&animation=fadeIn" />
+</div>
 
-  <!-- Texto animado digitando sozinho -->
+<!-- TEXTO ANIMADO -->
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FBC02D&center=true&vCenter=true&width=650&lines=Fala%2C+dev!+Bem-vindo+ao+meu+navio+do+c%C3%B3digo!;Explorando+os+mares+do+HTML%2C+CSS+e+JavaScript;Futuro+Rei+dos+Desenvolvedores+Web+%F0%9F%91%92;Apaixonado+por+c%C3%B3digo%2C+futebol%2C+PS5+e+One+Piece!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=720&lines=🏴‍☠️+Eu+vou+ser+o+Rei+dos+Programadores!;💻+Estudante+de+T.I+%7C+Front-End+Explorer;⚽+Camisa+10+na+quadra+e+player+de+PS5;⛵+Navegando+pela+Grand+Line+do+JavaScript!" alt="Typing SVG" />
   </a>
-
-  <br/>
-
-  <!-- Contador de visitas e status -->
-  <img src="https://komarev.com/ghpvc/?username=thiago-silva201&label=TRIPULANTES+QUE+PASSARAM+AQUI&color=D32F2F&style=for-the-badge" alt="Visitas no Perfil" />
 </div>
 
----
-
-### 🏴‍☠️ Sobre mim
-
-<table>
-  <tr>
-    <td width="62%">
-      <p>
-        E aí, tudo certo? Eu sou o <b>Thiago Silva</b>! Atualmente estou navegando pelos mares da <b>Tecnologia da Informação</b>, estudando e me especializando para criar aplicações web cada vez mais incríveis e interativas.
-      </p>
-      <p>
-        Assim como o Luffy reúne sua tripulação rumo a <i>Laugh Tale</i>, eu estou dominando as principais ferramentas de desenvolvimento para conquistar meu espaço no mundo da programação!
-      </p>
-      <ul>
-        <li>🔭 <b>Foco atual:</b> Desenvolvimento Front-End e lógica de programação.</li>
-        <li>🌐 <b>Portfólio Oficial:</b> <a href="https://thiago-silva201.github.io/Portif-lio_/"><b>Clique aqui para acessar meu site</b></a></li>
-        <li>⚽ <b>Hobbies:</b> Jogar bola, zerar jogos no <b>PS5</b> 🎮 e maratonar <b>One Piece</b> 👒.</li>
-      </ul>
-    </td>
-    <td width="38%" align="center">
-      <img src="https://media.tenor.com/2roX3uxz_68AAAAC/luffy-one-piece.gif" width="260" style="border-radius: 12px;" alt="Luffy One Piece"/>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🚀 Projetos em Destaque (Minha Vitrine)
-
-Dá uma olhada em alguns dos projetos que já tirei do papel e coloquei no ar:
-
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <h3>🌐 Meu Portfólio</h3>
-        <p>Minha página oficial reunindo meus trabalhos, habilidades e evolução na área de T.I.</p>
-        <a href="https://thiago-silva201.github.io/Portif-lio_/">
-          <img src="https://img.shields.io/badge/ACESSAR_PROJETO-FBC02D?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Acessar Portfólio"/>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <h3>🌴 GTA 6 Landing Page</h3>
-        <p>Página temática inspirada no universo de GTA VI, focada em design visual e responsividade.</p>
-        <a href="https://thiago-silva201.github.io/GTA-6/">
-          <img src="https://img.shields.io/badge/JOGAR_/_VER_AO_VIVO-D32F2F?style=for-the-badge&logo=playstation&logoColor=white" alt="Ver GTA 6"/>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <h3>⚔️ Minecraft Fight</h3>
-        <p>Projeto interativo inspirado em Minecraft com mecânicas de batalha direto no navegador.</p>
-        <a href="https://thiago-silva201.github.io/MINECRAFT-FIGHT/">
-          <img src="https://img.shields.io/badge/JOGAR_/_VER_AO_VIVO-388E3C?style=for-the-badge&logo=gamepad&logoColor=white" alt="Ver Minecraft Fight"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### 🛠️ Meu Arsenal (Tecnologias & Ferramentas)
-
-<div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Portugol-00599C?style=for-the-badge&logo=codeblocks&logoColor=white" alt="Portugol" />
-  <br/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</div>
-
----
-
-### 🎯 Rota de Evolução (O que estou estudando agora)
-
-Acompanhe meu progresso na jornada para dominar o desenvolvimento web:
-
-- [x] **Lógica de Programação** (Portugol & Algoritmos) — `Concluído! ✅`
-- [x] **Estrutura e Estilização Web** (HTML5 & CSS3) — `Em prática constante 🚀`
-- [ ] **JavaScript Moderno (DOM, APIs e Interatividade)** — `Estudando agora... 🔥`
-- [ ] **Git & GitHub Avançado** — `Em andamento ⚙️`
-- [ ] **Próximo passo: React.js ou Node.js** — `No radar 🧭`
-
----
-
-### 📊 Estatísticas da Minha Jornada no GitHub
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&title_color=FBC02D&icon_color=D32F2F&border_color=F57C00&bg_color=0D1117&locale=pt-br" alt="Estatísticas do GitHub"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=6&theme=tokyonight&title_color=FBC02D&border_color=F57C00&bg_color=0D1117&locale=pt-br" alt="Linguagens mais usadas"/>
+  <img src="https://komarev.com/ghpvc/?username=thiago-silva201&label=PIRATAS+QUE+PASSARAM+AQUI&color=8B0000&style=for-the-badge" alt="Visitas" />
 </div>
 
 <br/>
 
-<div align="center">
-  <!-- Gráfico de contribuições / atividade -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=tokyonight&ring=D32F2F&fire=FBC02D&currStreakLabel=FBC02D&border=F57C00&background=0D1117&locale=pt_BR" alt="Sequência de Commits"/>
-</div>
+---
+
+## 📜 CARTAZ DE PROCURADO (SOBRE MIM)
+
+<table align="center">
+  <tr>
+    <td width="60%">
+      <h3>☠️ WANTED — DEAD OR ALIVE</h3>
+      <p><b>Nome:</b> Thiago Silva ("O Desbravador da Grand Line")</p>
+      <p><b>Tripulação:</b> Estudantes de T.I. em busca do código perfeito</p>
+      <p><b>Recompensa Atual:</b> ฿ 300.000.000 Berries (e subindo a cada commit!)</p>
+      <br/>
+      <p>E aí, nakama! 👋 Sou estudante de <b>Tecnologia da Informação</b> e estou navegando pelos mares do desenvolvimento web, transformando café e lógica em projetos reais.</p>
+      <p>Quando não estou enfrentando monstros marinhos (os famosos <i>bugs</i> no código), você com certeza vai me encontrar:</p>
+      <ul>
+        <li>⚽ Batendo aquela bola com os amigos</li>
+        <li>🎮 Zerando campanhas no <b>PlayStation 5</b></li>
+        <li>🍖 Maratonando <b>One Piece</b> e acompanhando os Chapéus de Palha</li>
+      </ul>
+    </td>
+    <td width="40%" align="center">
+      <img src="https://media.giphy.com/media/SJXzadwbexJEAZ9S1B/giphy.gif" width="270" alt="Luffy Gear 5" />
+      <br/>
+      <sub><i>"Eu não quero conquistar nada. Só acho que o cara com mais liberdade no mar é o Rei dos Piratas!"</i></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 ---
 
-### 🤝 Vamos nos conectar?
+## 🍎 MINHAS AKUMA NO MI (TECNOLOGIAS & FERRAMENTAS)
 
-Quer trocar uma ideia sobre programação, bater um papo sobre futebol, jogos de PS5 ou teorias de One Piece? Me chama nas redes:
+Os poderes que já despertei na minha jornada até agora:
+
+<div align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portugol-00599C?style=for-the-badge&logo=codeblocks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+</div>
+
+<br/>
+
+---
+
+## 🧭 LOG POSE — ROTA DE EVOLUÇÃO
+
+Para onde a agulha do meu Log Pose está apontando agora:
+
+- [x] **Ilha 1:** Lógica de Programação com Portugol *(Conquistada! ✅)*
+- [x] **Ilha 2:** Estrutura e Estilo com HTML5 & CSS3 *(Conquistada! ✅)*
+- [x] **Ilha 3:** Prototipagem de Telas com Figma *(Conquistada! ✅)*
+- [ ] **Ilha Atual:** Dominando o Haki do **JavaScript** (DOM, Eventos e APIs) ⚔️
+- [ ] **Próximo Arquipélago:** Git Avançado, React e Banco de Dados 🗺️
+
+<br/>
+
+---
+
+## 💎 BAÚ DE TESOUROS (MEUS PROJETOS)
+
+Algumas das recompensas que já garanti nessa aventura:
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🗺️ Meu Portfólio</h3>
+      <p>Meu navio principal! Onde guardo toda a minha trajetória, habilidades e projetos desenvolvidos.</p>
+      <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
+        <img src="https://img.shields.io/badge/ZARPAR%20PARA%20O%20SITE-D4AF37?style=for-the-badge&logo=google-chrome&logoColor=black" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <h3>🏎️ Projeto GTA 6</h3>
+      <p>Página temática inspirada no universo de GTA VI, focada em visual impactante e layout responsivo.</p>
+      <a href="https://thiago-silva201.github.io/GTA-6/" target="_blank">
+        <img src="https://img.shields.io/badge/EXPLORAR%20PROJETO-8B0000?style=for-the-badge&logo=playstation&logoColor=white" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <h3>⚔️ Minecraft Fight</h3>
+      <p>Projeto interativo inspirado no mundo de Minecraft, colocando a lógica e o JavaScript em ação.</p>
+      <a href="https://thiago-silva201.github.io/MINECRAFT-FIGHT/" target="_blank">
+        <img src="https://img.shields.io/badge/ENTRAR%20NA%20ARENA-2E7D32?style=for-the-badge&logo=gamepad&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+## 📊 RELATÓRIO DA MARINHA (ESTATÍSTICAS)
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=radical&include_all_commits=true&count_private=true&title_color=FFD700&icon_color=FF3B3B&text_color=FFFFFF&bg_color=140505&border_color=8B0000" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=6&theme=radical&title_color=FFD700&text_color=FFFFFF&bg_color=140505&border_color=8B0000" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=radical&background=140505&border=8B0000&stroke=FFD700&ring=FF3B3B&fire=FFD700&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD700&sideLabels=FFD700&dates=CCCCCC" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+---
+
+## 🐌 DEN DEN MUSHI (ENTRE EM CONTATO)
+
+Quer trocar uma ideia sobre tecnologia, jogos ou recrutamento? Mande um sinal pelo Den Den Mushi!
 
 <div align="center">
   <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
-    <img src="https://img.shields.io/badge/Meu_Portfólio-FBC02D?style=for-the-badge&logo=safari&logoColor=black" alt="Portfólio"/>
+    <img src="https://img.shields.io/badge/Portfólio-D4AF37?style=for-the-badge&logo=safari&logoColor=black" />
   </a>
-  <!-- Substitua os links (#) abaixo pelos seus links reais quando quiser! -->
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  <a href="https://www.instagram.com/SEU-USUARIO-AQUI" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="mailto:seu-email@exemplo.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+  <a href="mailto:seuemail@exemplo.com">
+    <img src="https://img.shields.io/badge/E--mail-8B0000?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
 
-<!-- Rodapé decorativo -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC02D,50:F57C00,100:D32F2F&height=100&section=footer" width="100%"/>
+<br/>
+
+<!-- RODAPÉ -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,50:8B0000,100:D4AF37&height=110&section=footer" />
+</div>
