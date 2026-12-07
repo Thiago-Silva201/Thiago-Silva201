@@ -1,12 +1,12 @@
-<!-- TOPO: BANNER ONE PIECE COMPACTO -->
+<!-- TOPO: BANNER ONE PIECE (LINK CORRIGIDO E CENTRALIZADO) -->
 <div align="center">
-  <img width="65%" src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/refs/heads/main/Gemini_Generated_Image_yg5kxqyg5kxqyg5k.jpg" alt="Banner Thiago Silva" />
+  <img width="550" src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/main/Gemini_Generated_Image_yg5kxqyg5kxqyg5k.jpg" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Olá%2C+eu+sou+o+Thiago!+👋;Estudante+de+T.I.+focado+em+Desenvolvimento+Web;JavaScript+%7C+HTML+%7C+CSS+%7C+Figma;⚽+Futebol%2C+🎮+PS5+e+🏴‍☠️+One+Piece" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Olá%2C+eu+sou+o+Thiago!+👋;Estudante+de+T.I.+focado+em+Desenvolvimento+Web;JavaScript+%7C+HTML+%7C+CSS+%7C+Figma;⚽+Futebol%2C+🎮+PS5+e+🏴‍☠️+One+Piece" alt="Thiago Silva - Typing SVG" />
   </a>
 </div>
 
@@ -35,7 +35,7 @@
         </ul>
       </td>
       <td width="40%" align="center">
-        <img src="https://media.giphy.com/media/tuCFp8rod0x3O/giphy.gif" width="260" alt="Luffy sorrindo" />
+        <img src="https://media.giphy.com/media/tuCFp8rod0x3O/giphy.gif" width="260" alt="Luffy sorrindo GIF" />
       </td>
     </tr>
   </table>
@@ -48,13 +48,13 @@
 <h2>🛠️ Tecnologias & Ferramentas</h2>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Portugol-00599C?style=for-the-badge&logo=codeblocks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Portugol-00599C?style=for-the-badge&logo=codeblocks&logoColor=white" alt="Portugol" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
 <br/>
@@ -117,29 +117,29 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
 <h2>📊 Estatísticas no GitHub</h2>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&card_width=320" alt="Linguagens Mais Usadas" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thiago-silva201&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas GitHub Thiago" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-silva201&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&card_width=320" alt="Linguagens Mais Usadas Thiago" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Sequência de Commits" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-silva201&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak Thiago" />
 </div>
 
 <br/>
 
 ---
 
-<h2>📫 Onde me encontrar</h2>
+<h2> 📫 Onde me encontrar</h2>
 
 <div align="center">
   <a href="https://thiago-silva201.github.io/Portif-lio_/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-1e3a8a?style=for-the-badge&logo=safari&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfólio-1e3a8a?style=for-the-badge&logo=safari&logoColor=white" alt="Link Portfólio" />
   </a>
   <a href="https://www.instagram.com/thiagoanhaia_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Link Instagram" />
   </a>
   <a href="mailto:thiagoanhaia46@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar E-mail" />
   </a>
 </div>
 
@@ -147,5 +147,5 @@ Aqui estão alguns dos meus principais projetos desenvolvidos. Clique nos botõe
 
 <!-- RODAPÉ -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=100&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=100&section=footer" alt="Rodapé GitHub" />
 </div>
