@@ -1,6 +1,6 @@
-<!-- TOPO: BANNER DINÂMICO -->
+<!-- TOPO: BANNER ONE PIECE PERSONALIZADO -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:dc2626&height=210&section=header&text=Thiago%20Silva&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20T.I.%20%7C%20Desenvolvedor%20Front-End%20em%20Formação&descAlignY=62&descSize=18&animation=fadeIn" alt="Banner Thiago Silva" />
+  <img width="100%" src="https://raw.githubusercontent.com/Thiago-Silva201/Thiago-Silva201/refs/heads/main/Gemini_Generated_Image_yg5kxqyg5kxqyg5k.jpg" alt="Banner Thiago Silva" />
 </div>
 
 <!-- TEXTO ANIMADO -->
@@ -19,7 +19,7 @@
 
 ---
 
-<!-- SOBRE MIM + GIF DO ZORO -->
+<!-- SOBRE MIM + GIF DO LUFFY -->
 <div align="center">
   <table align="center" border="0" width="100%">
     <tr>
@@ -31,11 +31,11 @@
         <ul align="left">
           <li>⚽ Jogando futebol com a galera</li>
           <li>🎮 Curtindo uns jogos no <b>PlayStation 5</b></li>
-          <li>🏴‍☠️ Acompanhando <b>One Piece</b> (Zoro é o meu favorito!)</li>
+          <li>🏴‍☠️ Acompanhando <b>One Piece</b> (rumo ao topo!)</li>
         </ul>
       </td>
       <td width="40%" align="center">
-        <img src="https://media.tenor.com/Z9A_Z7q_W2AAAAAM/roronoa-zoro-one-piece.gif" width="260" alt="Zoro One Piece" />
+        <img src="https://media.giphy.com/media/tuCFp8rod0x3O/giphy.gif" width="260" alt="Luffy sorrindo" />
       </td>
     </tr>
   </table>
